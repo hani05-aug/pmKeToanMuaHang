@@ -66,7 +66,7 @@ flowchart LR
 - **Phân tích và mô hình hóa dữ liệu:** phân tích quy trình mua hàng – thanh toán – công nợ để thiết kế ERD và 9 bảng quan hệ trên SQL Server (`Users`, `Roles`, `Suppliers`, `Products`, `PurchaseOrders`, `PurchaseOrderDetails`, `Payments`, `PaymentDetails`, `SupplierDebts`) với 11 khóa ngoại.
 - **Quy tắc nghiệp vụ ở tầng dữ liệu:** thiết lập khóa chính, khóa ngoại, giá trị mặc định (VAT 10%), ràng buộc `CHECK` cho trạng thái phiếu; xây dựng cột tính toán cho thành tiền và tổng tiền phiếu, kèm hàm SQL tính tổng đơn hàng để số liệu luôn khớp với chi tiết.
 - **Thanh toán và công nợ:** thiết kế bảng trung gian `PaymentDetails` và sổ `SupplierDebts` để truy vết thanh toán từng phần và số dư nợ theo thời gian.
-- **Phối hợp trong nhóm:** soạn dữ liệu mẫu và [từ điển dữ liệu] cho thành viên giao diện và lập trình; phối hợp kiểm thử luồng nghiệp vụ.
+- **Phối hợp trong nhóm:** soạn dữ liệu mẫu và từ điển dữ liệu cho thành viên đảm nhiệm giao diện và lập trình; phối hợp kiểm thử luồng nghiệp vụ.
 
 ## 6. Cài đặt và chạy
 
