@@ -1,6 +1,5 @@
 # Thiết kế cơ sở dữ liệu – Phần mềm kế toán mua hàng
 
-> Tài liệu được soạn lại từ script `Database/script.sql` (SQL Server). Cột "Mô tả" là diễn giải nghiệp vụ, cần đối chiếu với báo cáo nhóm trước khi công bố.
 
 ## 1. Sơ đồ ERD
 
