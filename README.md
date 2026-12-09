@@ -67,7 +67,6 @@ flowchart LR
 - **Quy tắc nghiệp vụ ở tầng dữ liệu:** thiết lập khóa chính, khóa ngoại, giá trị mặc định (VAT 10%), ràng buộc `CHECK` cho trạng thái phiếu; xây dựng cột tính toán cho thành tiền và tổng tiền phiếu, kèm hàm SQL tính tổng đơn hàng để số liệu luôn khớp với chi tiết.
 - **Thanh toán và công nợ:** thiết kế bảng trung gian `PaymentDetails` và sổ `SupplierDebts` để truy vết thanh toán từng phần và số dư nợ theo thời gian.
 - **Phối hợp trong nhóm:** soạn dữ liệu mẫu và [từ điển dữ liệu] cho thành viên giao diện và lập trình; phối hợp kiểm thử luồng nghiệp vụ.
-- **Tài liệu phân tích bổ sung:** soạn lại [ERD và từ điển dữ liệu](Documents/database.md), [19 quy tắc nghiệp vụ](Documents/business-rules.md), [flowchart, use case và 8 user story](Documents/process-and-user-stories.md) từ báo cáo và CSDL của dự án.
 
 ## 6. Cài đặt và chạy
 
